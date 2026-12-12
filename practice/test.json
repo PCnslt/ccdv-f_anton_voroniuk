@@ -1,0 +1,195 @@
+{
+  "Abstract": "",
+  "AbstractSource": "Wikipedia",
+  "AbstractText": "",
+  "AbstractURL": "https://en.wikipedia.org/wiki/Eiffel_Tower_(disambiguation)",
+  "Answer": "",
+  "AnswerType": "",
+  "Definition": "",
+  "DefinitionSource": "",
+  "DefinitionURL": "",
+  "Entity": "",
+  "Heading": "Eiffel Tower",
+  "Image": "",
+  "ImageHeight": 0,
+  "ImageIsLogo": 0,
+  "ImageWidth": 0,
+  "Infobox": "",
+  "Redirect": "",
+  "RelatedTopics": [
+    {
+      "FirstURL": "https://duckduckgo.com/Eiffel_Tower",
+      "Icon": {
+        "Height": "",
+        "URL": "/i/d416ee42.jpg",
+        "Width": ""
+      },
+      "Result": "<a href=\"https://duckduckgo.com/Eiffel_Tower\">Eiffel Tower</a>A lattice tower on the Champ de Mars in Paris, France.",
+      "Text": "Eiffel Tower A lattice tower on the Champ de Mars in Paris, France."
+    },
+    {
+      "FirstURL": "https://duckduckgo.com/Eiffel_Tower_(Paris%2C_Texas)",
+      "Icon": {
+        "Height": "",
+        "URL": "",
+        "Width": ""
+      },
+      "Result": "<a href=\"https://duckduckgo.com/Eiffel_Tower_(Paris%2C_Texas)\">Eiffel Tower (Paris, Texas)</a>A landmark in the city of Paris, Texas. The tower was constructed in 1993.",
+      "Text": "Eiffel Tower (Paris, Texas) A landmark in the city of Paris, Texas. The tower was constructed in 1993."
+    },
+    {
+      "Name": "Structures",
+      "Topics": [
+        {
+          "FirstURL": "https://duckduckgo.com/Eiffel_Tower_(Paris%2C_Tennessee)",
+          "Icon": {
+            "Height": "",
+            "URL": "/i/e8de6b24.jpg",
+            "Width": ""
+          },
+          "Result": "<a href=\"https://duckduckgo.com/Eiffel_Tower_(Paris%2C_Tennessee)\">Eiffel Tower (Paris, Tennessee)</a>A landmark in the city of Paris, Tennessee.",
+          "Text": "Eiffel Tower (Paris, Tennessee) A landmark in the city of Paris, Tennessee."
+        },
+        {
+          "FirstURL": "https://duckduckgo.com/Eiffel_Tower_(Six_Flags)",
+          "Icon": {
+            "Height": "",
+            "URL": "",
+            "Width": ""
+          },
+          "Result": "<a href=\"https://duckduckgo.com/Eiffel_Tower_(Six_Flags)\">Eiffel Tower (Six Flags)</a>The two Eiffel Towers in Six Flags parks-one at Kings Dominion and one at Kings Island\u2014are...",
+          "Text": "Eiffel Tower (Six Flags) The two Eiffel Towers in Six Flags parks-one at Kings Dominion and one at Kings Island\u2014are..."
+        },
+        {
+          "FirstURL": "https://duckduckgo.com/Tour_Eiffel_Bridge",
+          "Icon": {
+            "Height": "",
+            "URL": "/i/9744540e.jpg",
+            "Width": ""
+          },
+          "Result": "<a href=\"https://duckduckgo.com/Tour_Eiffel_Bridge\">Tour Eiffel Bridge</a> A small but ornate bridge in Gatineau, Quebec, Canada.",
+          "Text": "Tour Eiffel Bridge A small but ornate bridge in Gatineau, Quebec, Canada."
+        }
+      ]
+    },
+    {
+      "Name": "Other uses",
+      "Topics": [
+        {
+          "FirstURL": "https://duckduckgo.com/Eiffel_Tower_(Delaunay_series)",
+          "Icon": {
+            "Height": "",
+            "URL": "",
+            "Width": ""
+          },
+          "Result": "<a href=\"https://duckduckgo.com/Eiffel_Tower_(Delaunay_series)\">Eiffel Tower (Delaunay series)</a>A cycle of paintings and drawings of the Eiffel Tower.",
+          "Text": "Eiffel Tower (Delaunay series) A cycle of paintings and drawings of the Eiffel Tower."
+        },
+        {
+          "FirstURL": "https://duckduckgo.com/EiffelTowers_Nijmegen",
+          "Icon": {
+            "Height": "",
+            "URL": "",
+            "Width": ""
+          },
+          "Result": "<a href=\"https://duckduckgo.com/EiffelTowers_Nijmegen\">EiffelTowers Nijmegen</a>A Dutch basketball club based in Nijmegen.",
+          "Text": "EiffelTowers Nijmegen A Dutch basketball club based in Nijmegen."
+        },
+        {
+          "FirstURL": "https://duckduckgo.com/Heroes_Den_Bosch",
+          "Icon": {
+            "Height": "",
+            "URL": "",
+            "Width": ""
+          },
+          "Result": "<a href=\"https://duckduckgo.com/Heroes_Den_Bosch\">Heroes Den Bosch</a>A Dutch professional basketball club based in 's-Hertogenbosch.",
+          "Text": "Heroes Den Bosch A Dutch professional basketball club based in's-Hertogenbosch."
+        }
+      ]
+    },
+    {
+      "Name": "See also",
+      "Topics": [
+        {
+          "FirstURL": "https://duckduckgo.com/d/Eiffel",
+          "Icon": {
+            "Height": "",
+            "URL": "",
+            "Width": ""
+          },
+          "Result": "<a href=\"https://duckduckgo.com/d/Eiffel\">Eiffel</a> See related meanings for the word 'Eiffel'.",
+          "Text": "Eiffel See related meanings for the word 'Eiffel'."
+        },
+        {
+          "FirstURL": "https://duckduckgo.com/d/Tower",
+          "Icon": {
+            "Height": "",
+            "URL": "",
+            "Width": ""
+          },
+          "Result": "<a href=\"https://duckduckgo.com/d/Tower\">Tower</a> See related meanings for the word 'Tower'.",
+          "Text": "Tower See related meanings for the word 'Tower'."
+        }
+      ]
+    }
+  ],
+  "Results": [],
+  "Type": "D",
+  "meta": {
+    "attribution": null,
+    "blockgroup": null,
+    "created_date": null,
+    "description": "Wikipedia",
+    "designer": null,
+    "dev_date": null,
+    "dev_milestone": "live",
+    "developer": [
+      {
+        "name": "DDG Team",
+        "type": "ddg",
+        "url": "http://www.duckduckhack.com"
+      }
+    ],
+    "example_query": "nikola tesla",
+    "id": "wikipedia_fathead",
+    "is_stackexchange": null,
+    "js_callback_name": "wikipedia",
+    "live_date": null,
+    "maintainer": {
+      "github": "duckduckgo"
+    },
+    "name": "Wikipedia",
+    "perl_module": "DDG::Fathead::Wikipedia",
+    "producer": null,
+    "production_state": "online",
+    "repo": "fathead",
+    "signal_from": "wikipedia_fathead",
+    "src_domain": "en.wikipedia.org",
+    "src_id": 1,
+    "src_name": "Wikipedia",
+    "src_options": {
+      "directory": "",
+      "is_fanon": 0,
+      "is_mediawiki": 1,
+      "is_wikipedia": 1,
+      "language": "en",
+      "min_abstract_length": "20",
+      "skip_abstract": 0,
+      "skip_abstract_paren": 0,
+      "skip_end": "0",
+      "skip_icon": 0,
+      "skip_image_name": 0,
+      "skip_qr": "",
+      "source_skip": "",
+      "src_info": ""
+    },
+    "src_url": null,
+    "status": "live",
+    "tab": "About",
+    "topic": [
+      "productivity"
+    ],
+    "unsafe": 0
+  }
+}
+(.venv) pcnslt@Mac practice % 
