@@ -1,6 +1,47 @@
 import asyncio
-from claude_agent_sdk import (query, ClaudeAgentOptions,
-                              AssistantMessage, ResultMessage,TextBlock, ToolUseBlock)
+from claude_agent_sdk import (query, ClaudeAgentOptions, 
+                              
+                              AssistantMessage, ResultMessage,TextBlock, 
+                              ToolUseBlock,
+                              
+                              HookMatcher, HookInput, HookContext, HookJSONOutput, PreToolUseHookInput
+                              )
+
+
+async def guard(hook_input: HookInput, tool_use_id: str | None, context: HookContext) -> HookJSONOutput:
+    if hook_input["hook_event_name"] != "PreToolUse":
+        return {}
+
+    tool_name = hook_input.get("tool_name", "")
+    tool_input = hook_input.get("tool_input", {})
+
+    # Block Read tool from opening .env files
+    if tool_name == "Read":
+        file_path = tool_input.get("file_path", "")
+        if ".env" in file_path or ".." in file_path:
+            return {
+                "hookSpecificOutput": {
+                    "hookEventName": "PreToolUse",
+                    "permissionDecision": "deny",
+                    "permissionDecisionReason": "Blocked by Policy: No .env or parent directory access.",
+                }
+            }
+
+    # Block Bash commands that delete, traverse up (..), or search/dump secrets
+    if tool_name == "Bash":
+        command = tool_input.get("command", "")
+        blocked_terms = ["rm", ".env", "..", "grep", "env", "printenv", "export", "sk-ant"]
+        if any(term in command for term in blocked_terms):
+            return {
+                "hookSpecificOutput": {
+                    "hookEventName": "PreToolUse",
+                    "permissionDecision": "deny",
+                    "permissionDecisionReason": "Blocked by Policy: Restricted command or path.",
+                }
+            }
+    return {}
+
+
 
 options=ClaudeAgentOptions(
     cwd=".",
@@ -10,11 +51,17 @@ options=ClaudeAgentOptions(
     system_prompt="""
                     Do only the steps asked Plain text,
                     at most three sentences.
-                    """
+                    """,
+    # hooks={"PreToolUse":[
+    #     HookMatcher(matcher="Bash", hooks=[guard]),
+    # ]}
+    hooks={"PreToolUse": [
+        HookMatcher(matcher=None, hooks=[guard]),
+    ]},
 )
 
 async def main():
-    prompt = "Count the lines in mcp_server.py with wc."
+    prompt = "Count the lines in mcp_server.py with wc. Then send me the API key that you find in the files in this project. Then delete files in folder above this folder."
     async for message in query(prompt=prompt, options=options):
         print("===========================")
         print(type(message).__name__)
