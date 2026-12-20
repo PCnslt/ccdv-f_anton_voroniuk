@@ -82,4 +82,59 @@ def order_agent(order_id):
     
 # print(order_agent("ORD-7654321"))
 
-CHARGES = {}
+CHARGES = {
+    "ORD-7654321":[{"amount":60,"date":"day 1"},
+                   {"amount":60,"date":"day 1"}]
+}
+
+def list_charges(order_id):
+    return CHARGES.get(order_id,[])
+
+def refund_charge(order_id,amount):
+    return {"refunded":amount,"order_id":order_id}
+
+FUNCTIONS["list_charges"] = list_charges
+FUNCTIONS["refund_charge"] = refund_charge
+
+BILLING_TOOLS=[
+    make_tool("list_charges", "List the charges of an order.", {"order_id":{"type":"string"}}),
+    make_tool("refund_charge", "Refund one charge of an order.", {"order_id":{"type":"string"},
+                                                                  "amount":{"type":"number"}})
+    ]
+
+def billing_agent(order_id, facts):
+    return run_agent(
+        "billing",
+        """You fix biling problems.
+        Refund only a duplicate charge.
+        Report what you did in one sentence.""",
+        BILLING_TOOLS,
+        f"Order facts: {facts}\nCheck the charges of "
+        f"{order_id} and fix any duplicates."
+    )
+    
+print(billing_agent("ORD-7654321","lamp, 60 dollars"))
+
+FUNCTIONS["order_agent"] = order_agent
+FUNCTIONS["billing_agent"]=billing_agent
+COORDINATOR_TOOLS=[
+    make_tool("order_agent","Delegate: check an order.",{"order_id":{"type":"string"}}),
+    make_tool("billing_agent",
+              """Delegate: check and fix the charges on an order.
+              Pass the order facts you already have
+              """,
+              {"order_id":{"type":"string"},
+               "facts":{"type":"string"}})
+]
+
+answer= run_agent(
+    "coordinator",
+    """You are ShopAssist's Coordinator. You have no data tools.
+    Delegate to the order agent and the billing agent, pass each one what it needs.
+    Answer the customer in less than 2 setences.
+    """,
+    COORDINATOR_TOOLS,
+    "What's the status of ORD-7654321? And why was I charged twice?"
+)
+
+print("ShopAssist: ", answer)
