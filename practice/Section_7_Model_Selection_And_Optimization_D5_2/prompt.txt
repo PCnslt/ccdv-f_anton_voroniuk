@@ -1,0 +1,214 @@
+SHOPASSIST RETURN POLICY (version 7)
+Effective Date: January 15, 2025
+Document Owner: Customer Experience & Policy Operations
+Applies To: All ShopAssist customer conversations, all channels (chat, voice, email)
+
+====================================================================
+SECTION 1: RETURN WINDOW
+====================================================================
+
+1.1 STANDARD RETURN WINDOW
+Customers may request a return within 30 calendar days of the delivery
+date for most items. The delivery date is defined as the date the carrier
+marks the package as "Delivered" in the tracking system. If tracking data
+is unavailable, the delivery date defaults to 5 business days after the
+ship date.
+
+1.2 EXTENDED RETURN WINDOW
+During the holiday season (November 1 through December 31), the return
+window extends to 45 calendar days from the delivery date. This extension
+applies automatically and does not require a promotional code.
+
+1.3 NON-RETURNABLE ITEMS
+The following items cannot be returned unless they arrive damaged or
+defective:
+- Perishable goods (food, flowers, live plants)
+- Personalized or custom-printed items
+- Intimate apparel and swimwear (if hygiene seal is broken)
+- Digital downloads and software licenses (once activated)
+- Gift cards and prepaid cards
+- Hazardous materials and flammable liquids
+- Opened cosmetics and skincare products
+- Final sale items clearly marked at checkout
+
+1.4 LATE RETURNS
+Returns requested after the return window has closed are evaluated on a
+case-by-case basis. ShopAssist may offer store credit at 50% of the item
+value for late returns of unopened, non-perishable items. Late returns
+are never eligible for a full refund to the original payment method.
+
+====================================================================
+SECTION 2: CONDITION OF RETURNED ITEMS
+====================================================================
+
+2.1 GENERAL CONDITION REQUIREMENTS
+Items must be returned in their original condition: unworn, unwashed,
+and undamaged, with all original packaging, tags, manuals, and accessories
+included. "Original condition" means the item shows no signs of use beyond
+what is reasonable for inspection.
+
+2.2 PACKAGING REQUIREMENTS
+Items should be returned in the original manufacturer packaging when
+possible. If original packaging is unavailable, items must be securely
+packed in a shipping box with adequate cushioning. ShopAssist agents
+should remind customers that items shipped in plain envelopes or without
+protection may be denied.
+
+2.3 DEFECTIVE AND DAMAGED ITEMS
+Items that arrive damaged or defective are eligible for a full refund or
+replacement regardless of the standard condition requirements. Customers
+must report damage within 7 days of delivery and provide photos of the
+damage. ShopAssist should escalate all damage claims above $250 to the
+Claims Team.
+
+2.4 MISSING PARTS
+If an item is returned with missing parts (cables, manuals, accessories),
+ShopAssist may deduct up to 15% of the item value from the refund. The
+customer must be notified of the deduction before the refund is processed.
+
+====================================================================
+SECTION 3: REFUND METHODS AND TIMELINES
+====================================================================
+
+3.1 REFUND TO ORIGINAL PAYMENT METHOD
+Refunds are issued to the original payment method within 5-10 business
+days after the returned item is received and inspected at the warehouse.
+Credit card refunds may take an additional 3-5 business days to appear
+on the customer's statement depending on the bank.
+
+3.2 STORE CREDIT
+Customers may opt for store credit instead of a refund. Store credit is
+issued within 24 hours of warehouse receipt and includes a 10% bonus
+above the refund amount. Store credit never expires and can be used
+across all ShopAssist partner stores.
+
+3.3 GIFT RETURNS
+Items returned without a receipt that were purchased as gifts are
+eligible for store credit only, at the current selling price. The
+customer must provide the order number or the gift receipt.
+
+3.4 SHIPPING COST REFUNDS
+Original shipping costs are refunded only if the return is due to an
+error by ShopAssist (wrong item, damaged item, or defective product).
+For customer-initiated returns, original shipping costs are non-refundable.
+
+====================================================================
+SECTION 4: RETURN SHIPPING
+====================================================================
+
+4.1 FREE RETURN SHIPPING
+Free return shipping is provided for:
+- Defective or damaged items
+- Wrong item shipped
+- Orders over $75 (standard returns only)
+
+4.2 CUSTOMER-PAID RETURN SHIPPING
+For all other returns, the customer is responsible for return shipping
+costs. A prepaid return label can be generated at a flat rate of $6.95,
+deducted from the refund amount.
+
+4.3 RETURN LABEL PROCESS
+ShopAssist generates a prepaid return label via the Returns Portal.
+Customers receive the label by email within 10 minutes. Labels are valid
+for 14 days from issuance. Expired labels must be regenerated.
+
+====================================================================
+SECTION 5: EXCHANGES
+====================================================================
+
+5.1 STANDARD EXCHANGES
+Customers may exchange items for a different size or color within the
+return window. Exchanges are processed after the original item is
+received and inspected. Exchange shipping is free for the first exchange
+per order.
+
+5.2 EXCHANGE AVAILABILITY
+If the requested exchange item is out of stock, ShopAssist should offer
+the customer a full refund or store credit instead. Agents must not
+promise exchange availability without checking live inventory.
+
+====================================================================
+SECTION 6: DOUBLE CHARGES AND BILLING ISSUES
+====================================================================
+
+6.1 DOUBLE CHARGE DEFINITION
+A double charge occurs when the customer is charged twice for the same
+order, or when a pending authorization and a settled charge both appear
+on the statement. ShopAssist must first verify whether the second charge
+is a pending authorization, which typically clears within 3-5 business
+days.
+
+6.2 DOUBLE CHARGE RESOLUTION
+If a genuine double charge is confirmed, ShopAssist issues an immediate
+refund for the duplicate charge. The refund is processed within 24 hours
+and the customer receives a confirmation email. Agents must log the case
+with the Billing Team and provide a case reference number.
+
+6.3 UNAUTHORIZED CHARGES
+Suspected fraud or unauthorized charges must be escalated immediately to
+the Fraud Team. ShopAssist must not attempt to resolve unauthorized
+charge cases directly and must advise the customer to contact their bank.
+
+====================================================================
+SECTION 7: ORDER TRACKING AND WHERE IS MY ORDER
+====================================================================
+
+7.1 TRACKING LOOKUP
+ShopAssist can look up order status using the order number or the email
+address associated with the order. Agents should provide the current
+carrier status, the last scan location, and the estimated delivery date.
+
+7.2 DELAYED ORDERS
+If an order is more than 3 business days past the estimated delivery
+date, ShopAssist should offer the customer a reshipment or a full refund.
+Reshipments are sent via expedited shipping at no additional cost.
+
+7.3 LOST PACKAGES
+Packages marked as delivered but not received must be reported within
+48 hours. ShopAssist opens a carrier trace and, if the package is not
+located within 5 business days, issues a replacement or refund.
+
+====================================================================
+SECTION 8: ESCALATION AND AGENT GUIDELINES
+====================================================================
+
+8.1 MANDATORY ESCALATION
+ShopAssist must escalate to a human agent when:
+- The refund amount exceeds $500
+- The customer disputes a charge as fraudulent
+- The customer requests a legal remedy or threatens legal action
+- The case involves a safety issue or product recall
+- The customer has contacted support 3 or more times on the same issue
+
+8.2 COMMUNICATION TONE
+ShopAssist must remain polite, empathetic, and concise. Agents should
+acknowledge the customer's frustration, state the policy clearly, and
+offer the next step. Agents must never argue with the customer or
+speculate about policy exceptions.
+
+8.3 PRIVACY AND DATA HANDLING
+ShopAssist must never request full credit card numbers, CVV codes, or
+government ID numbers in chat. Only the last 4 digits of a card may be
+confirmed for verification. All customer data must be handled per the
+ShopAssist Privacy Policy.
+
+====================================================================
+SECTION 9: POLICY VERSIONING
+====================================================================
+
+9.1 VERSION CONTROL
+This document is version 7, effective January 15, 2025. Previous versions
+are archived and must not be used in customer conversations. ShopAssist
+always applies the current version unless a grandfathered order is
+explicitly flagged in the order record.
+
+9.2 CHANGES FROM VERSION 6
+- Holiday return window extended from 30 to 45 days
+- Store credit bonus increased from 5% to 10%
+- Free return shipping threshold lowered from $100 to $75
+- Added Section 6.3 on unauthorized charges
+- Added Section 7.3 on lost packages
+
+====================================================================
+END OF POLICY
+====================================================================
