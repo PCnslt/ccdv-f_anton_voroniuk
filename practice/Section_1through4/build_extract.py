@@ -1,7 +1,7 @@
 import json
 from pathlib import Path
 
-from validate import extract
+from Section_1through4.validate import extract
 
 requests = []
 
